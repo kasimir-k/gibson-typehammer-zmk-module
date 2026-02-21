@@ -1,3 +1,11 @@
-# No whitespace after the comma or in your keyboard name!
-config SHIELD_GIBSON_TYPEHAMMER
-    def_bool $(shields_list_contains,gibson_typehammer)
+# No whitespace after the comma or in your part name!
+config SHIELD_GIBSON_TYPEHAMMER_LEFT
+    def_bool $(shields_list_contains,gibson_typehammer_left)
+
+# No whitespace after the comma or in your part name!
+config SHIELD_GIBSON_TYPEHAMMER_RIGHT
+    def_bool $(shields_list_contains,gibson_typehammer_right)
+
+# No whitespace after the comma or in the keyboard name!
+config SHIELD_GIBSON_TYPEHAMMER_DONGLE
+    def_bool $(shields_list_contains,gibson_typehammer_dongle)
